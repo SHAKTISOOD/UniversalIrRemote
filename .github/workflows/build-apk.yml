@@ -22,8 +22,12 @@ jobs:
       - name: Run tests and build
         run: sh ./gradlew testDebugUnitTest assembleDebug --stacktrace
 
-      - uses: actions/upload-artifact@v5
+      - name: Name the APK
+        run: cp app/build/outputs/apk/debug/app-debug.apk UniversalIrRemote.apk
+
+      # archive: false offers the APK itself instead of a zip.
+      - uses: actions/upload-artifact@v7
         with:
-          name: UniversalIrRemote-apk
-          path: app/build/outputs/apk/debug/*.apk
+          path: UniversalIrRemote.apk
+          archive: false
           if-no-files-found: error
