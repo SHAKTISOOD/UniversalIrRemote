@@ -1,0 +1,1053 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "type": "TV",
+      "brands": [
+        {
+          "id": "xiaomi",
+          "name": "Xiaomi / Mi TV",
+          "codeSets": [
+            {
+              "id": "xiaomi-1",
+              "name": "Mi TV / Mi Box remote",
+              "protocol": "XIAOMI",
+              "address": "86",
+              "confidence": "HIGH",
+              "source": "Flipper-IRDB TVs/Xiaomi/Xiaomi_TV.ir, Streaming_Devices/Xiaomi/Xiaomi_MiBox2.ir",
+              "buttons": {
+                "POWER": "XIAOMI:3C:CC",
+                "HOME": "08",
+                "OK": "0D",
+                "MENU": "04",
+                "UP": "05",
+                "DOWN": "06",
+                "LEFT": "0B",
+                "RIGHT": "0C",
+                "BACK": "07",
+                "VOL_UP": "0E",
+                "VOL_DOWN": "0F"
+              }
+            },
+            {
+              "id": "xiaomi-2",
+              "name": "Mi TV remote with number pad",
+              "protocol": "XIAOMI",
+              "address": "86",
+              "confidence": "MEDIUM",
+              "source": "Flipper-IRDB _Converted_/IR_Plus/X/XIAOMI/TV 4S.ir (key codes), Xiaomi framing",
+              "buttons": {
+                "POWER": "XIAOMI:3C:CC",
+                "INFO": "AC",
+                "SETTINGS": "A4",
+                "NUM_1": "C1",
+                "NUM_2": "C2",
+                "NUM_3": "C3",
+                "NUM_4": "C4",
+                "NUM_5": "C5",
+                "NUM_6": "C6",
+                "NUM_7": "C7",
+                "NUM_8": "C8",
+                "NUM_9": "C9",
+                "INPUT": "01",
+                "NUM_0": "CA",
+                "GUIDE": "A2",
+                "CH_UP": "AA",
+                "OK": "0D",
+                "MUTE": "A1",
+                "CH_DOWN": "AB",
+                "HOME": "08",
+                "BACK": "07",
+                "RED": "CB",
+                "VOL_UP": "0E",
+                "YELLOW": "CD",
+                "GREEN": "CC",
+                "VOL_DOWN": "0F",
+                "BLUE": "CE",
+                "LAST_CHANNEL": "D4",
+                "MENU": "04",
+                "UP": "05",
+                "DOWN": "06",
+                "LEFT": "0B",
+                "RIGHT": "0C"
+              }
+            },
+            {
+              "id": "xiaomi-3",
+              "name": "Older Mi TV (NEC)",
+              "protocol": "NEC",
+              "address": "3C",
+              "confidence": "LOW",
+              "source": "Flipper-IRDB _Converted_/IR_Plus/X/XIAOMI/TV 4S.ir",
+              "buttons": {
+                "POWER": "CC",
+                "INFO": "NEC:86:AC",
+                "SETTINGS": "NEC:86:A4",
+                "NUM_1": "NEC:86:C1",
+                "NUM_2": "NEC:86:C2",
+                "NUM_3": "NEC:86:C3",
+                "NUM_4": "NEC:86:C4",
+                "NUM_5": "NEC:86:C5",
+                "NUM_6": "NEC:86:C6",
+                "NUM_7": "NEC:86:C7",
+                "NUM_8": "NEC:86:C8",
+                "NUM_9": "NEC:86:C9",
+                "INPUT": "NEC:86:01",
+                "NUM_0": "NEC:86:CA",
+                "GUIDE": "NEC:86:A2",
+                "CH_UP": "NEC:86:AA",
+                "OK": "NEC:86:0D",
+                "MUTE": "NEC:86:A1",
+                "CH_DOWN": "NEC:86:AB",
+                "HOME": "NEC:86:08",
+                "BACK": "NEC:86:07",
+                "RED": "NEC:86:CB",
+                "VOL_UP": "NEC:86:0E",
+                "YELLOW": "NEC:86:CD",
+                "GREEN": "NEC:86:CC",
+                "VOL_DOWN": "NEC:86:0F",
+                "BLUE": "NEC:86:CE",
+                "LAST_CHANNEL": "NEC:86:D4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "samsung",
+          "name": "Samsung",
+          "codeSets": [
+            {
+              "id": "samsung-1",
+              "name": "Samsung TV, power 02",
+              "protocol": "SAMSUNG32",
+              "address": "7",
+              "confidence": "HIGH",
+              "source": "Flipper-IRDB TVs/Samsung/Samsung_BN59-01315B.ir, Samsung_TV_Full.ir",
+              "buttons": {
+                "POWER": "02",
+                "UP": "60",
+                "DOWN": "61",
+                "RIGHT": "62",
+                "LEFT": "65",
+                "OK": "68",
+                "EXIT": "2D",
+                "BACK": "58",
+                "HOME": "79",
+                "INPUT": "01",
+                "NETFLIX": "F3",
+                "VOL_UP": "07",
+                "VOL_DOWN": "0B",
+                "MUTE": "0F",
+                "CH_UP": "12",
+                "CH_DOWN": "10",
+                "NUM_1": "04",
+                "NUM_2": "05",
+                "NUM_3": "06",
+                "NUM_4": "08",
+                "NUM_5": "09",
+                "NUM_6": "0A",
+                "NUM_7": "0C",
+                "NUM_8": "0D",
+                "NUM_9": "0E",
+                "NUM_0": "11",
+                "LAST_CHANNEL": "13",
+                "RED": "6C",
+                "GREEN": "14",
+                "YELLOW": "15",
+                "BLUE": "16",
+                "GUIDE": "4F",
+                "INFO": "1F",
+                "PLAY": "47",
+                "PAUSE": "4A",
+                "STOP": "46",
+                "REWIND": "45",
+                "FORWARD": "48",
+                "SETTINGS": "1A"
+              }
+            },
+            {
+              "id": "samsung-2",
+              "name": "Samsung Smart TV, power E6",
+              "protocol": "SAMSUNG32",
+              "address": "7",
+              "confidence": "HIGH",
+              "source": "Flipper-IRDB TVs/Samsung/Samsung_BN59-01315B.ir",
+              "buttons": {
+                "POWER": "E6",
+                "UP": "60",
+                "DOWN": "61",
+                "RIGHT": "62",
+                "LEFT": "65",
+                "OK": "68",
+                "EXIT": "2D",
+                "BACK": "58",
+                "HOME": "79",
+                "INPUT": "01",
+                "NETFLIX": "F3",
+                "VOL_UP": "07",
+                "VOL_DOWN": "0B",
+                "MUTE": "0F",
+                "CH_UP": "12",
+                "CH_DOWN": "10",
+                "NUM_1": "04",
+                "NUM_2": "05",
+                "NUM_3": "06",
+                "NUM_4": "08",
+                "NUM_5": "09",
+                "NUM_6": "0A",
+                "NUM_7": "0C",
+                "NUM_8": "0D",
+                "NUM_9": "0E",
+                "NUM_0": "11",
+                "LAST_CHANNEL": "13",
+                "RED": "6C",
+                "GREEN": "14",
+                "YELLOW": "15",
+                "BLUE": "16",
+                "GUIDE": "4F",
+                "INFO": "1F",
+                "PLAY": "47",
+                "PAUSE": "4A",
+                "STOP": "46",
+                "REWIND": "45",
+                "FORWARD": "48",
+                "SETTINGS": "1A"
+              }
+            }
+          ]
+        },
+        {
+          "id": "lg",
+          "name": "LG",
+          "codeSets": [
+            {
+              "id": "lg-1",
+              "name": "LG TV",
+              "protocol": "NEC",
+              "address": "4",
+              "confidence": "HIGH",
+              "source": "Flipper-IRDB TVs/LG/LG_AKB76040302.ir",
+              "buttons": {
+                "POWER": "08",
+                "UP": "40",
+                "DOWN": "41",
+                "LEFT": "07",
+                "RIGHT": "06",
+                "OK": "44",
+                "INPUT": "0B",
+                "VOL_UP": "02",
+                "VOL_DOWN": "03",
+                "CH_UP": "00",
+                "CH_DOWN": "01",
+                "MUTE": "09",
+                "SETTINGS": "43",
+                "NETFLIX": "56",
+                "HOME": "7C",
+                "BACK": "28",
+                "EXIT": "5B",
+                "NUM_1": "11",
+                "NUM_2": "12",
+                "NUM_3": "13",
+                "NUM_4": "14",
+                "NUM_5": "15",
+                "NUM_6": "16",
+                "NUM_7": "17",
+                "NUM_8": "18",
+                "NUM_9": "19",
+                "NUM_0": "10",
+                "INFO": "AA"
+              }
+            }
+          ]
+        },
+        {
+          "id": "sony",
+          "name": "Sony",
+          "codeSets": [
+            {
+              "id": "sony-1",
+              "name": "Sony Bravia",
+              "protocol": "SIRC12",
+              "address": "1",
+              "confidence": "HIGH",
+              "source": "Flipper-IRDB TVs/Sony/Sony_RMT_TX100D.ir",
+              "buttons": {
+                "POWER": "15",
+                "CH_UP": "10",
+                "CH_DOWN": "11",
+                "VOL_UP": "12",
+                "VOL_DOWN": "13",
+                "INPUT": "25",
+                "NUM_1": "00",
+                "NUM_2": "01",
+                "NUM_3": "02",
+                "NUM_4": "03",
+                "NUM_5": "04",
+                "NUM_6": "05",
+                "NUM_7": "06",
+                "NUM_8": "07",
+                "NUM_9": "08",
+                "NUM_0": "09",
+                "EXIT": "63",
+                "RED": "SIRC15:97:25",
+                "GREEN": "SIRC15:97:26",
+                "YELLOW": "SIRC15:97:27",
+                "BLUE": "SIRC15:97:24",
+                "GUIDE": "SIRC15:A4:5B",
+                "BACK": "SIRC15:97:23",
+                "HOME": "60",
+                "UP": "74",
+                "DOWN": "75",
+                "LEFT": "34",
+                "RIGHT": "33",
+                "OK": "65",
+                "MUTE": "14",
+                "PLAY": "SIRC15:97:1A",
+                "PAUSE": "SIRC15:97:19",
+                "STOP": "SIRC15:97:18",
+                "MENU": "SIRC15:97:36"
+              }
+            }
+          ]
+        },
+        {
+          "id": "tcl",
+          "name": "TCL",
+          "codeSets": [
+            {
+              "id": "tcl-1",
+              "name": "TCL Android / Google TV",
+              "protocol": "RCA",
+              "address": "F",
+              "confidence": "HIGH",
+              "source": "Flipper-IRDB TVs/TCL/TCL_65C635K.ir",
+              "buttons": {
+                "POWER": "54",
+                "MUTE": "FC",
+                "VOL_UP": "F4",
+                "VOL_DOWN": "74",
+                "HOME": "10",
+                "OK": "2F",
+                "BACK": "E4",
+                "UP": "9A",
+                "DOWN": "1A",
+                "LEFT": "6A",
+                "RIGHT": "EA",
+                "MENU": "37",
+                "INPUT": "C5",
+                "SETTINGS": "F3",
+                "CH_UP": "B4",
+                "CH_DOWN": "34",
+                "INFO": "3C",
+                "NUM_0": "0C",
+                "NUM_1": "8C",
+                "NUM_2": "4C",
+                "NUM_3": "CC",
+                "NUM_4": "2C",
+                "NUM_5": "AC",
+                "NUM_6": "6C",
+                "NUM_7": "EC",
+                "NUM_8": "1C",
+                "NUM_9": "9C",
+                "EXIT": "60",
+                "GUIDE": "58",
+                "RED": "00",
+                "GREEN": "17",
+                "YELLOW": "27",
+                "BLUE": "1B",
+                "REWIND": "B8",
+                "PAUSE": "98",
+                "PLAY": "A8",
+                "FORWARD": "38",
+                "NETFLIX": "F7"
+              }
+            },
+            {
+              "id": "tcl-2",
+              "name": "TCL Smart TV (older)",
+              "protocol": "RCA",
+              "address": "F",
+              "confidence": "MEDIUM",
+              "source": "Flipper-IRDB TVs/TCL/TCL_40S615.ir",
+              "buttons": {
+                "POWER": "54",
+                "INPUT": "C5",
+                "MENU": "10",
+                "INFO": "3C",
+                "BACK": "E4",
+                "OK": "2F",
+                "UP": "9A",
+                "DOWN": "1A",
+                "LEFT": "6A",
+                "RIGHT": "EA",
+                "STOP": "F8",
+                "MUTE": "FC",
+                "VOL_UP": "F4",
+                "VOL_DOWN": "74",
+                "CH_UP": "B4",
+                "CH_DOWN": "34",
+                "GUIDE": "58",
+                "EXIT": "60"
+              }
+            },
+            {
+              "id": "tcl-3",
+              "name": "TCL Roku TV",
+              "protocol": "NECEXT",
+              "address": "C7EA",
+              "confidence": "MEDIUM",
+              "source": "Flipper-IRDB TVs/TCL/TCL_UnknownModel2.ir",
+              "buttons": {
+                "POWER": "E817",
+                "HOME": "FC03",
+                "LEFT": "E11E",
+                "OK": "D52A",
+                "RIGHT": "D22D",
+                "MUTE": "DF20",
+                "VOL_UP": "F00F",
+                "VOL_DOWN": "EF10"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "AC",
+      "brands": [
+        {
+          "id": "voltas",
+          "name": "Voltas",
+          "codeSets": [
+            {
+              "id": "voltas-1",
+              "name": "Voltas",
+              "protocol": "VOLTAS",
+              "confidence": "MEDIUM",
+              "source": "IRremoteESP8266 ir_Voltas (122LZF window AC)"
+            },
+            {
+              "id": "voltas-midea",
+              "name": "Midea-built models",
+              "protocol": "COOLIX",
+              "confidence": "LOW",
+              "source": "IRremoteESP8266 ir_Coolix (generic candidate)"
+            },
+            {
+              "id": "voltas-tcl",
+              "name": "TCL-built models",
+              "protocol": "TCL112",
+              "confidence": "LOW",
+              "source": "IRremoteESP8266 ir_Tcl (generic candidate)"
+            },
+            {
+              "id": "voltas-gree",
+              "name": "Gree-built models",
+              "protocol": "GREE",
+              "confidence": "LOW",
+              "source": "IRremoteESP8266 ir_Gree (generic candidate)"
+            }
+          ]
+        },
+        {
+          "id": "daikin",
+          "name": "Daikin",
+          "codeSets": [
+            {
+              "id": "daikin-1",
+              "name": "Daikin (long frame)",
+              "protocol": "DAIKIN",
+              "confidence": "HIGH",
+              "source": "IRremoteESP8266 ir_Daikin (ARC433/ARC466 remotes)"
+            },
+            {
+              "id": "daikin-2",
+              "name": "Daikin (short frame)",
+              "protocol": "DAIKIN152",
+              "confidence": "MEDIUM",
+              "source": "IRremoteESP8266 ir_Daikin (ARC480 remotes)"
+            }
+          ]
+        },
+        {
+          "id": "lg",
+          "name": "LG",
+          "codeSets": [
+            {
+              "id": "lg-ac-1",
+              "name": "LG split / Dual Inverter",
+              "protocol": "LG2",
+              "confidence": "HIGH",
+              "source": "IRremoteESP8266 ir_LG (AKB remotes)"
+            },
+            {
+              "id": "lg-ac-2",
+              "name": "LG (older)",
+              "protocol": "LG",
+              "confidence": "MEDIUM",
+              "source": "IRremoteESP8266 ir_LG"
+            }
+          ]
+        },
+        {
+          "id": "bluestar",
+          "name": "Blue Star",
+          "codeSets": [
+            {
+              "id": "bluestar-1",
+              "name": "Blue Star",
+              "protocol": "BLUESTAR",
+              "confidence": "MEDIUM",
+              "source": "github.com/harshbhosale01/Bluestar-AC-IR-codes, IRremoteESP8266 ir_BluestarHeavy"
+            },
+            {
+              "id": "bluestar-gree",
+              "name": "Gree-built models",
+              "protocol": "GREE",
+              "confidence": "LOW",
+              "source": "IRremoteESP8266 ir_Gree (generic candidate)"
+            },
+            {
+              "id": "bluestar-tcl",
+              "name": "TCL-built models",
+              "protocol": "TCL112",
+              "confidence": "LOW",
+              "source": "IRremoteESP8266 ir_Tcl (generic candidate)"
+            },
+            {
+              "id": "bluestar-midea",
+              "name": "Midea-built models",
+              "protocol": "COOLIX",
+              "confidence": "LOW",
+              "source": "IRremoteESP8266 ir_Coolix (generic candidate)"
+            }
+          ]
+        },
+        {
+          "id": "lloyd",
+          "name": "Lloyd",
+          "codeSets": [
+            {
+              "id": "lloyd-1",
+              "name": "Lloyd Inverter",
+              "protocol": "LLOYD",
+              "confidence": "MEDIUM",
+              "source": "Flipper-IRDB ACs/Lloyd/Lloyd_GLS12I3FWSBV.ir"
+            },
+            {
+              "id": "lloyd-tcl",
+              "name": "TCL-built models",
+              "protocol": "TCL112",
+              "confidence": "LOW",
+              "source": "IRremoteESP8266 ir_Tcl (generic candidate)"
+            },
+            {
+              "id": "lloyd-gree",
+              "name": "Gree-built models",
+              "protocol": "GREE",
+              "confidence": "LOW",
+              "source": "IRremoteESP8266 ir_Gree (generic candidate)"
+            },
+            {
+              "id": "lloyd-midea",
+              "name": "Midea-built models",
+              "protocol": "COOLIX",
+              "confidence": "LOW",
+              "source": "IRremoteESP8266 ir_Coolix (generic candidate)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "SET_TOP_BOX",
+      "brands": [
+        {
+          "id": "tataplay",
+          "name": "Tata Play (Tata Sky)",
+          "codeSets": [
+            {
+              "id": "tataplay-1",
+              "name": "Tata Sky / Tata Play box",
+              "protocol": "RC6_SKY",
+              "address": "0",
+              "confidence": "MEDIUM",
+              "source": "Flipper-IRDB _Converted_/IR_Plus/T/TATA SKY/DVB-TYPE1.ir",
+              "buttons": {
+                "POWER": "0C",
+                "MUTE": "0D",
+                "INPUT": "80",
+                "VOL_UP": "10",
+                "VOL_DOWN": "11",
+                "CH_UP": "20",
+                "CH_DOWN": "21",
+                "UP": "58",
+                "DOWN": "59",
+                "LEFT": "5A",
+                "RIGHT": "5B",
+                "OK": "5C",
+                "BACK": "83",
+                "GUIDE": "CC",
+                "MENU": "84",
+                "INFO": "CB",
+                "RED": "6D",
+                "GREEN": "6E",
+                "YELLOW": "6F",
+                "BLUE": "70",
+                "NUM_0": "00",
+                "NUM_1": "01",
+                "NUM_2": "02",
+                "NUM_3": "03",
+                "NUM_4": "04",
+                "NUM_5": "05",
+                "NUM_6": "06",
+                "NUM_7": "07",
+                "NUM_8": "08",
+                "NUM_9": "09"
+              }
+            }
+          ]
+        },
+        {
+          "id": "airtel",
+          "name": "Airtel Digital TV",
+          "codeSets": [
+            {
+              "id": "airtel-1",
+              "name": "Airtel digital TV box",
+              "protocol": "NECEXT",
+              "address": "A1DE",
+              "confidence": "MEDIUM",
+              "source": "Flipper-IRDB _Converted_/IR_Plus/A/AIRTEL/STB2.ir",
+              "buttons": {
+                "POWER": "21DE",
+                "MUTE": "29D6",
+                "VOL_UP": "41BE",
+                "CH_UP": "817E",
+                "VOL_DOWN": "09F6",
+                "CH_DOWN": "11EE",
+                "NUM_1": "E11E",
+                "NUM_2": "619E",
+                "NUM_3": "A15E",
+                "NUM_4": "D12E",
+                "NUM_5": "51AE",
+                "NUM_6": "916E",
+                "NUM_7": "F10E",
+                "NUM_8": "718E",
+                "NUM_9": "B14E",
+                "NUM_0": "49B6",
+                "UP": "817E",
+                "MENU": "C936",
+                "LEFT": "09F6",
+                "OK": "9966",
+                "RIGHT": "41BE",
+                "BACK": "C13E",
+                "DOWN": "11EE",
+                "EXIT": "6996"
+              }
+            }
+          ]
+        },
+        {
+          "id": "dishtv",
+          "name": "Dish TV / d2h",
+          "codeSets": [
+            {
+              "id": "dishtv-1",
+              "name": "d2h / Dish TV box",
+              "protocol": "NEC",
+              "address": "60",
+              "confidence": "LOW",
+              "source": "Flipper-IRDB _Converted_/IR_Plus/V/VIDEOCON/SAT.ir",
+              "buttons": {
+                "POWER": "12",
+                "MUTE": "10",
+                "BACK": "0E",
+                "MENU": "47",
+                "EXIT": "5B",
+                "RED": "13",
+                "GREEN": "15",
+                "YELLOW": "63",
+                "BLUE": "17",
+                "VOL_UP": "1A",
+                "VOL_DOWN": "1E",
+                "CH_UP": "1B",
+                "CH_DOWN": "1F",
+                "UP": "5F",
+                "DOWN": "54",
+                "LEFT": "59",
+                "RIGHT": "58",
+                "OK": "60",
+                "INFO": "52",
+                "NUM_0": "00",
+                "NUM_1": "01",
+                "NUM_2": "02",
+                "NUM_3": "03",
+                "NUM_4": "04",
+                "NUM_5": "05",
+                "NUM_6": "06",
+                "NUM_7": "07",
+                "NUM_8": "08",
+                "NUM_9": "09"
+              }
+            }
+          ]
+        },
+        {
+          "id": "videocon",
+          "name": "Videocon d2h",
+          "codeSets": [
+            {
+              "id": "videocon-1",
+              "name": "Videocon d2h box",
+              "protocol": "NEC",
+              "address": "60",
+              "confidence": "MEDIUM",
+              "source": "Flipper-IRDB _Converted_/IR_Plus/V/VIDEOCON/SAT.ir",
+              "buttons": {
+                "POWER": "12",
+                "MUTE": "10",
+                "BACK": "0E",
+                "MENU": "47",
+                "EXIT": "5B",
+                "RED": "13",
+                "GREEN": "15",
+                "YELLOW": "63",
+                "BLUE": "17",
+                "VOL_UP": "1A",
+                "VOL_DOWN": "1E",
+                "CH_UP": "1B",
+                "CH_DOWN": "1F",
+                "UP": "5F",
+                "DOWN": "54",
+                "LEFT": "59",
+                "RIGHT": "58",
+                "OK": "60",
+                "INFO": "52",
+                "NUM_0": "00",
+                "NUM_1": "01",
+                "NUM_2": "02",
+                "NUM_3": "03",
+                "NUM_4": "04",
+                "NUM_5": "05",
+                "NUM_6": "06",
+                "NUM_7": "07",
+                "NUM_8": "08",
+                "NUM_9": "09"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "FAN",
+      "brands": [
+        {
+          "id": "atomberg",
+          "name": "Atomberg",
+          "codeSets": [
+            {
+              "id": "atomberg-1",
+              "name": "Atomberg BLDC fan",
+              "protocol": "NECEXT",
+              "address": "F300",
+              "confidence": "HIGH",
+              "source": "Flipper-IRDB Fans/Atomberg/Atomberg_fan.ir",
+              "buttons": {
+                "POWER": "6E91",
+                "SPEED_1": "748B",
+                "SPEED_2": "6F90",
+                "SPEED_3": "758A",
+                "SPEED_4": "6C93",
+                "SPEED_5": "7788",
+                "BOOST": "708F",
+                "TIMER": "6996",
+                "LIGHT": "6897",
+                "SLEEP": "718E"
+              }
+            }
+          ]
+        },
+        {
+          "id": "generic",
+          "name": "Other fan",
+          "codeSets": [
+            {
+              "id": "fan-1",
+              "name": "Fan type A",
+              "protocol": "NEC",
+              "address": "30",
+              "confidence": "LOW",
+              "source": "Flipper-IRDB Fans/Mycarbon/Mycarbon_Fan.ir",
+              "buttons": {
+                "POWER": "8C",
+                "SPEED_UP": "95",
+                "SPEED_DOWN": "85",
+                "OSCILLATE": "83",
+                "TIMER": "87",
+                "MODE": "86"
+              }
+            },
+            {
+              "id": "fan-2",
+              "name": "Fan type B",
+              "protocol": "NEC",
+              "address": "30",
+              "confidence": "LOW",
+              "source": "Flipper-IRDB Fans/LeaderPro/LeaderPro_Desk_Fan.ir",
+              "buttons": {
+                "POWER": "8C",
+                "MODE": "87",
+                "TIMER": "86",
+                "OSCILLATE": "9C",
+                "SPEED_DOWN": "83",
+                "SPEED_UP": "85"
+              }
+            },
+            {
+              "id": "fan-3",
+              "name": "Fan type C",
+              "protocol": "NEC",
+              "address": "0",
+              "confidence": "LOW",
+              "source": "Flipper-IRDB Fans/Silver_Crest/SilverCrest_Fan.ir",
+              "buttons": {
+                "POWER": "46",
+                "SPEED": "44",
+                "TIMER": "16",
+                "MODE": "0D"
+              }
+            },
+            {
+              "id": "fan-4",
+              "name": "Fan type D",
+              "protocol": "NEC",
+              "address": "1",
+              "confidence": "LOW",
+              "source": "Flipper-IRDB Fans/Honeywell/Honeywell_Fan_C152.ir",
+              "buttons": {
+                "POWER": "1D",
+                "SPEED": "1A",
+                "OSCILLATE": "18",
+                "TIMER": "0D"
+              }
+            },
+            {
+              "id": "fan-5",
+              "name": "Fan type E",
+              "protocol": "NEC",
+              "address": "80",
+              "confidence": "LOW",
+              "source": "Flipper-IRDB Fans/Kinzo/Kinzo_LQ-AC02S_Fan.ir",
+              "buttons": {
+                "POWER": "12",
+                "OSCILLATE": "06",
+                "SPEED": "05",
+                "TIMER": "1F"
+              }
+            },
+            {
+              "id": "fan-6",
+              "name": "Fan type F",
+              "protocol": "NECEXT",
+              "address": "FC00",
+              "confidence": "LOW",
+              "source": "Flipper-IRDB Fans/Xpelair/Xpelair_XPA360CF_Fan.ir",
+              "buttons": {
+                "POWER": "7F80",
+                "SPEED": "7A85",
+                "MODE": "7E81",
+                "TIMER": "7986",
+                "OSCILLATE": "7D82"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "PROJECTOR",
+      "brands": [
+        {
+          "id": "epson",
+          "name": "Epson",
+          "codeSets": [
+            {
+              "id": "epson-1",
+              "name": "Epson projector",
+              "protocol": "NECEXT",
+              "address": "5583",
+              "confidence": "HIGH",
+              "source": "Flipper-IRDB Projectors/Epson/Epson_projector_remote_159917600.ir",
+              "buttons": {
+                "POWER": "6F90",
+                "INPUT": "738C",
+                "MENU": "659A",
+                "NUM_1": "5EA1",
+                "NUM_2": "5DA2",
+                "NUM_3": "5CA3",
+                "NUM_4": "5BA4",
+                "NUM_5": "5AA5",
+                "NUM_6": "59A6",
+                "NUM_7": "58A7",
+                "NUM_8": "57A8",
+                "NUM_9": "56A9",
+                "NUM_0": "5FA0",
+                "BACK": "7B84",
+                "OK": "7A85",
+                "UP": "4FB0",
+                "LEFT": "4CB3",
+                "RIGHT": "4EB1",
+                "DOWN": "4DB2",
+                "PAGE_UP": "7986",
+                "PAGE_DOWN": "7887",
+                "VOL_UP": "6798",
+                "VOL_DOWN": "6699",
+                "MUTE": "6C93",
+                "FREEZE": "6D92"
+              }
+            }
+          ]
+        },
+        {
+          "id": "benq",
+          "name": "BenQ",
+          "codeSets": [
+            {
+              "id": "benq-1",
+              "name": "BenQ home projector",
+              "protocol": "NECEXT",
+              "address": "3000",
+              "confidence": "HIGH",
+              "source": "Flipper-IRDB Projectors/BenQ/BenQ_TH671ST.ir",
+              "buttons": {
+                "POWER": "B04F",
+                "POWER_OFF": "B14E",
+                "UP": "F40B",
+                "LEFT": "F20D",
+                "RIGHT": "F10E",
+                "DOWN": "F30C",
+                "OK": "EA15",
+                "BACK": "7A85",
+                "MENU": "F00F",
+                "INPUT": "FB04",
+                "MUTE": "EB14",
+                "VOL_DOWN": "7C83",
+                "VOL_UP": "7D82",
+                "PAUSE": "57A8",
+                "REWIND": "5BA4",
+                "PLAY": "56A9",
+                "FORWARD": "58A7",
+                "STOP": "55AA",
+                "BLANK": "F807"
+              }
+            },
+            {
+              "id": "benq-2",
+              "name": "BenQ business projector",
+              "protocol": "NECEXT",
+              "address": "3000",
+              "confidence": "HIGH",
+              "source": "Flipper-IRDB Projectors/BenQ/BenQ_MH856UST.ir",
+              "buttons": {
+                "POWER": "B04F",
+                "POWER_OFF": "B14E",
+                "MENU": "F00F",
+                "INPUT": "FB04",
+                "FREEZE": "FC03",
+                "BLANK": "F807",
+                "UP": "F40B",
+                "DOWN": "F30C",
+                "LEFT": "F20D",
+                "RIGHT": "F10E",
+                "MUTE": "EB14",
+                "VOL_UP": "6897",
+                "VOL_DOWN": "6798",
+                "PAGE_UP": "FA05",
+                "PAGE_DOWN": "F906"
+              }
+            }
+          ]
+        },
+        {
+          "id": "optoma",
+          "name": "Optoma",
+          "codeSets": [
+            {
+              "id": "optoma-1",
+              "name": "Optoma projector",
+              "protocol": "NECEXT",
+              "address": "504F",
+              "confidence": "HIGH",
+              "source": "Flipper-IRDB Projectors/Optoma/Optoma_projector.ir",
+              "buttons": {
+                "POWER": "FD02",
+                "BLANK": "FC03",
+                "FREEZE": "F30C",
+                "VOL_UP": "F807",
+                "VOL_DOWN": "F50A",
+                "PAGE_UP": "FA05",
+                "PAGE_DOWN": "F906",
+                "MENU": "EE11",
+                "UP": "EC13",
+                "LEFT": "E916",
+                "RIGHT": "EA15",
+                "DOWN": "EB14",
+                "OK": "E817"
+              }
+            },
+            {
+              "id": "optoma-2",
+              "name": "Optoma DH series",
+              "protocol": "NEC",
+              "address": "32",
+              "confidence": "MEDIUM",
+              "source": "Flipper-IRDB Projectors/Optoma/Optoma_DH1011.ir",
+              "buttons": {
+                "POWER": "81",
+                "INPUT": "C3",
+                "RED": "CC",
+                "UP": "C6",
+                "LEFT": "C8",
+                "RIGHT": "C9",
+                "DOWN": "C7",
+                "OK": "C5",
+                "VOL_DOWN": "8F",
+                "VOL_UP": "8C",
+                "FREEZE": "8B"
+              }
+            }
+          ]
+        },
+        {
+          "id": "wanbo",
+          "name": "Wanbo",
+          "codeSets": [
+            {
+              "id": "wanbo-1",
+              "name": "Wanbo projector",
+              "protocol": "NEC",
+              "address": "3B",
+              "confidence": "MEDIUM",
+              "source": "Flipper-IRDB Projectors/Wanbo/Wanbo_T6_Max.ir",
+              "buttons": {
+                "POWER": "00",
+                "VOL_UP": "0A",
+                "VOL_DOWN": "08",
+                "BACK": "0E",
+                "UP": "0D",
+                "DOWN": "15",
+                "LEFT": "10",
+                "RIGHT": "12",
+                "OK": "11",
+                "HOME": "14",
+                "MENU": "0C"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
